@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="CursoTopDown2D"
-run/main_scene="uid://24uoct5i5nsp"
+run/main_scene="uid://sa6iimgogfoa"
 config/features=PackedStringArray("4.5", "Mobile")
 config/icon="res://icon.svg"
 
